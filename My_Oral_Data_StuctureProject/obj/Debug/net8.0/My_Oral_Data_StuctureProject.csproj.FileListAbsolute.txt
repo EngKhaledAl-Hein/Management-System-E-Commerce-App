@@ -1,0 +1,14 @@
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.AssemblyInfoInputs.cache
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.AssemblyInfo.cs
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.csproj.CoreCompileInputs.cache
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\bin\Debug\net8.0\My_Oral_Data_StuctureProject.exe
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\bin\Debug\net8.0\My_Oral_Data_StuctureProject.deps.json
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\bin\Debug\net8.0\My_Oral_Data_StuctureProject.runtimeconfig.json
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\bin\Debug\net8.0\My_Oral_Data_StuctureProject.dll
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\bin\Debug\net8.0\My_Oral_Data_StuctureProject.pdb
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.dll
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\refint\My_Oral_Data_StuctureProject.dll
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.pdb
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\My_Oral_Data_StuctureProject.genruntimeconfig.cache
+C:\Users\Khaled Alhein\source\repos\My_Oral_Data_StuctureProject\My_Oral_Data_StuctureProject\obj\Debug\net8.0\ref\My_Oral_Data_StuctureProject.dll
